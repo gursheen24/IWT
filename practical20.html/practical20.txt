@@ -1,0 +1,7 @@
+Experiment No. 20.
+
+Aim:
+Identify and correct errors (alignment, broken links, HTML and CSS errors) in a college
+website using Browser Developer Tools and validate the corrected code.
+
+Output:

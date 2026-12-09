@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Menu</title>
+  <style>
+    body { font-family: Arial; background: #fafafa; }
+    .menu {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      gap: 15px;
+    }
+    .item {
+      flex: 1 1 200px;
+      background: white;
+      border: 1px solid #ccc;
+      padding: 15px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <h1 style="text-align:center;">Our Menu</h1>
+  <div class="menu">
+    <div class="item"><h3>Burger</h3><p>Rs. 99</p></div>
+    <div class="item"><h3>Pizza</h3><p>Rs. 199</p></div>
+    <div class="item"><h3>Pasta</h3><p>Rs. 149</p></div>
+    <div class="item"><h3>Sandwich</h3><p>Rs. 79</p></div>
+  </div>
+</body>
+</html>

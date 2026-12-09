@@ -1,0 +1,8 @@
+Experiment No. 10.
+
+Aim:
+Improve the college/student webpage by implementing semantic HTML elements, meaningful
+labels, alternative text for images, accessible form controls, keyboard-friendly
+navigation and other accessibility features.
+
+Output:

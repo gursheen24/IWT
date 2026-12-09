@@ -1,0 +1,16 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+h1 {
+  color: blue;
+  text-align: center;
+  font-size: 32px;
+  text-transform: uppercase;
+}
+.note {
+  font-size: 1.2em;
+  color: #555;
+  text-decoration: underline;
+  letter-spacing: 1px;
+}

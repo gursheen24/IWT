@@ -1,0 +1,8 @@
+Experiment No. 22.
+
+Aim:
+Deploy a tested and optimized static website on GitHub Pages: create and configure the
+repository and upload the required website files.
+
+Output:
+Paste the screenshot of the live GitHub Pages site here

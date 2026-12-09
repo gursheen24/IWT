@@ -1,0 +1,7 @@
+Experiment No. 19.
+
+Aim:
+Build a student portal interface using the Bootstrap navbar, responsive navigation, forms,
+buttons, cards and grid components.
+
+Output:

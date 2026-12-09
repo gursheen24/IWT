@@ -1,0 +1,7 @@
+Experiment No. 24.
+
+Aim:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap,
+testing, optimization and deployment techniques as a mini project.
+
+Output:

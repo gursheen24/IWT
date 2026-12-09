@@ -1,0 +1,7 @@
+Experiment No. 7.
+
+Aim:
+Enhance the student registration form by implementing HTML5 validation using required,
+pattern, min, max, minlength, maxlength, email and other attributes.
+
+Output:

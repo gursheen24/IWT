@@ -1,0 +1,8 @@
+Experiment No. 9.
+
+Aim:
+Create a college/student portal webpage with a well-organized navigation menu, clearly
+structured content sections, buttons, forms and feedback messages, applying basic UI/UX
+principles.
+
+Output:

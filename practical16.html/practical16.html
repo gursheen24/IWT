@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo Classes</title>
+  <style>
+    a { color: blue; }
+    a:hover { color: red; }
+    a:active { color: green; }
+    input:focus { background: lightyellow; }
+    li:first-child { font-weight: bold; }
+    li:nth-child(even) { color: purple; }
+
+    /* pseudo-elements */
+    .title::before { content: "★ "; color: gold; }
+    .title::after { content: " ★"; color: gold; }
+    p::first-letter { font-size: 30px; color: crimson; }
+  </style>
+</head>
+<body>
+  <h1 class="title">Pseudo Demo</h1>
+  <p>Hover over the links below.</p>
+  <a href="#">Link One</a><br>
+  <a href="#">Link Two</a><br><br>
+  <input type="text" placeholder="Click here">
+  <ul>
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+    <li>Item 4</li>
+  </ul>
+</body>
+</html>

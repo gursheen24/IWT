@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Website</title>
+  <style>
+    body { font-family: Arial; margin: 0; }
+    nav { background: #333; padding: 10px; }
+    nav a { color: white; margin-right: 10px; }
+    .box {
+      width: 300px;
+      margin: 20px auto;        /* FIX 1: was "margin: auto 20px", box was not centered */
+      padding: 15px;
+      border: 1px solid #999;   /* FIX 2: was "border 1px solid" (missing colon) */
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="Practical2.html">Profile</a>   <!-- FIX 3: was "Practical2.htm", broken link -->
+    <a href="#about">About</a>
+  </nav>
+  <div class="box" id="about">
+    <h2>About College</h2>
+    <p>This is the corrected page.</p>      <!-- FIX 4: <p> was never closed -->
+    <img src="https://picsum.photos/200" alt="campus">  <!-- FIX 5: alt was missing -->
+  </div>
+</body>
+</html>

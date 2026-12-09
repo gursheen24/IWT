@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Validated Form</title></head>
+<body>
+  <h1>Registration with Validation</h1>
+  <form>
+    Name: <input type="text" required minlength="3" maxlength="30"><br><br>
+    Email: <input type="email" required><br><br>
+    Phone: <input type="text" pattern="[0-9]{10}" title="Enter 10 digits" required><br><br>
+    Age: <input type="number" min="17" max="30" required><br><br>
+    Password: <input type="password" minlength="6" required><br><br>
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>

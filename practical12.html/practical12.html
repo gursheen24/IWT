@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Selectors</title>
+  <style>
+    body { color: gray; }                 /* inherited by children */
+    p { color: blue; }                    /* element selector */
+    .highlight { color: green; }          /* class selector */
+    #special { color: red; }              /* ID selector */
+    input[type="text"] { background: yellow; }  /* attribute selector */
+    div p { font-style: italic; }         /* combined selector */
+    p.highlight { font-weight: bold; }    /* combined: element + class */
+  </style>
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <p>Normal paragraph (element selector)</p>
+  <p class="highlight">Class paragraph</p>
+  <p id="special" class="highlight">ID wins over class (higher specificity)</p>
+  <div><p>Paragraph inside a div</p></div>
+  <input type="text" placeholder="Attribute selector">
+</body>
+</html>

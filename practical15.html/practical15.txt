@@ -1,0 +1,7 @@
+Experiment No. 15.
+
+Aim:
+Create a responsive webpage for a news portal using viewport units, relative units,
+breakpoints and media queries.
+
+Output:

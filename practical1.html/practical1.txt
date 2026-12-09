@@ -1,0 +1,23 @@
+Experiment No. 1.
+
+Aim:
+Explain Client-Server Architecture and observe HTTP requests and responses using Browser
+Developer Tools.
+
+Output:
+$ curl -v http://127.0.0.1:8766/Practical1.html
+--- Request sent by the client ---
+> GET /Practical1.html HTTP/1.1
+> Host: 127.0.0.1:8766
+> User-Agent: curl/8.5.0
+> Accept: */*
+>
+--- Response from the server ---
+< HTTP/1.0 200 OK
+< Server: SimpleHTTP/0.6 Python/3.13.18
+< Date: Thu, 03 Dec 2026 11:44:59 GMT
+< Content-type: text/html
+< Content-Length: 263
+< Last-Modified: Thu, 03 Dec 2026 11:43:27 GMT
+<
+
